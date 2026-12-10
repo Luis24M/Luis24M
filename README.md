@@ -1,32 +1,46 @@
 <sub>**Español** · [English](README.en.md)</sub>
 
-### Hola, soy Luis
+# Hola, soy Luis 👋
 
-Hago software con el que negocios reales trabajan todo el día: sistemas de punto de venta para restaurantes y tiendas en Perú, programas de fidelización, billing. Casi todo vive en repos privados (¡perdón!), así que lo que vas a encontrar aquí es lo que construyo fuera de horario, por curiosidad.
+Hago software para negocios que lo usan todo el día: restaurantes, tiendas y empresas en Perú. Puntos de venta, programas de fidelización, cobros. Del tipo de sistema que no se puede caer a la hora del almuerzo, con el restaurante lleno.
+
+Casi todo eso vive en repos privados, así que mi GitHub se ve más tranquilo de lo que es. Lo que sí está aquí son las cosas que hago por curiosidad, casi siempre después de pensar *«¿y si pruebo esto?»*.
 
 <img src="assets/terminal-es.svg" alt="Terminal: Luis, ingeniero de producto en Trujillo, Perú. Construye un POS con facturación SUNAT y agentes de IA en PANCA, y plataformas de fidelización y billing en Handel." width="100%">
 
-Ahora mismo soy Tech & Product Lead de PANCA Negocios e ingeniero de software en Handel. Últimamente me tienen enganchado los agentes de IA que se portan bien en producción, y SwiftUI por mi cuenta. El trabajo privado está en mi [portafolio](https://porafolio.amplify.app/), contado como historias.
+Hoy soy **Tech & Product Lead en PANCA Negocios** e **ingeniero de software en Handel**. Me gusta estar entre producto e ingeniería: entender qué le duele al negocio, decidir qué construir y después meterme al código. Últimamente ando metido en agentes de IA que tienen que funcionar con clientes reales, y aprendiendo SwiftUI de a poco.
 
-### Hecho por curiosidad
+El trabajo que no puedo subir lo cuento en mi [portafolio](https://porafolio.amplify.app/).
 
-[**Notas Rápidas**](https://github.com/Luis24M/notas-rapidas-mac). Se me olvidaba lo que me decían en medio de una tarea, así que metí una app de notas en la barra de menú de macOS.
+---
 
-[**Features de nodo vs. lavado de dinero**](https://github.com/Luis24M/elliptic2-node-features). ¿Dónde está la señal en Elliptic2? Resulta que en las features de los nodos. Una GNN en una sola GPU de consumo le ganó a un baseline que necesitaba 160 CPUs y días.
+## Lo que hice por curiosidad
 
-[**¿El software vibe-coded es menos seguro?**](https://github.com/Luis24M/vibeSecurity) Escaneé 550 repos para comprobarlo. Los vibe-coded tenían cerca del doble de vulnerabilidades por línea de código.
+### [Notas Rápidas](https://github.com/Luis24M/notas-rapidas-mac)
+Estás concentrado, alguien te pasa un dato importante y a los cinco minutos ya no te acuerdas. Me pasaba seguido, así que hice una app de notas que vive en la barra de menú de macOS. Ahora mis pendientes me miran desde arriba de la pantalla, con el número y todo.
 
-[**GHL Workflow Toolkit**](https://github.com/Luis24M/ghl-workflow-toolkit). Un plugin de Claude Code, porque la documentación de la API de GoHighLevel deja fuera justo lo que necesitas.
+### [Features de nodos vs. lavado de dinero](https://github.com/Luis24M/elliptic2-node-features)
+Quería saber dónde estaba la señal en Elliptic2, un dataset de lavado de dinero con Bitcoin. Resultó que casi toda estaba en las features de los nodos. Una GNN en una sola GPU de casa le ganó a un baseline que corría en 160 CPUs durante días.
 
-Y de la universidad: [detección de pólipos](https://github.com/Luis24M/DL_Proyecto_MoralesLuis_Deteccion) con YOLOv8 y [clasificación de emociones en tweets](https://github.com/Luis24M/nlp_final) con BERT.
+### [¿El software vibe-coded es menos seguro?](https://github.com/Luis24M/vibeSecurity)
+Con tanta gente programando a punta de prompts, me dio curiosidad cómo quedaba la seguridad. Revisé 550 repos, la mitad vibe-coded y la otra mitad hechos a la antigua. Los vibe-coded tenían casi el doble de vulnerabilidades por línea de código.
 
-### Con lo que trabajo
+### [GHL Workflow Toolkit](https://github.com/Luis24M/ghl-workflow-toolkit)
+Me peleé bastante con la API de GoHighLevel, porque la documentación no dice cómo armar workflows que de verdad funcionen. Lo que fui descubriendo lo metí en un plugin de Claude Code, para que nadie más tenga que pasar por lo mismo.
+
+### De la universidad
+- [Detección de pólipos](https://github.com/Luis24M/DL_Proyecto_MoralesLuis_Deteccion) en colonoscopías con YOLOv8.
+- [Clasificación de emociones en tweets](https://github.com/Luis24M/nlp_final), desde TF-IDF hasta BERT.
+
+---
+
+## Con lo que trabajo
 
 <img src="https://skillicons.dev/icons?i=ts,nestjs,angular,react,postgres,mongodb,redis,python,pytorch,swift&perline=10" alt="TypeScript, NestJS, Angular, React Native, PostgreSQL, MongoDB, Redis, Python, PyTorch, Swift">
 
-### Escríbeme
+## Hablemos
 
-[LinkedIn](https://www.linkedin.com/in/lui24) · [Correo](mailto:luno2402@gmail.com) · o abre un issue en cualquiera de estos repos.
+Si algo de aquí te llamó la atención, o tienes entre manos un problema parecido, escríbeme por [LinkedIn](https://www.linkedin.com/in/lui24) o al [correo](mailto:luno2402@gmail.com).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luis24M/Luis24M/output/github-contribution-grid-snake-dark.svg">

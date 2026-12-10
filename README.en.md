@@ -1,32 +1,46 @@
 <sub>[Español](https://github.com/Luis24M) · **English**</sub>
 
-### Hey, I'm Luis
+# Hey, I'm Luis 👋
 
-I make software that real businesses run on all day: point-of-sale systems for restaurants and stores in Peru, loyalty programs, billing. Most of it lives in private repos (sorry!), so what you'll find here is the stuff I build after hours, out of curiosity.
+I build software for businesses that use it all day: restaurants, stores and companies in Peru. Point of sale, loyalty programs, billing. The kind of system that can't go down at lunchtime, with the restaurant full.
+
+Most of that lives in private repos, so my GitHub looks quieter than it really is. What you will find here is the stuff I build out of curiosity, usually right after thinking *"what if I try this?"*.
 
 <img src="assets/terminal.svg" alt="Terminal: luis, product engineer from Trujillo, Peru. Building a POS with SUNAT e-invoicing and AI agents at PANCA, and loyalty and billing platforms at Handel." width="100%">
 
-Right now I'm Tech & Product Lead for PANCA Negocios and a software engineer at Handel. Lately I'm into AI agents that behave in production, and SwiftUI on the side. The private work is on my [portfolio](https://porafolio.amplify.app/), told as stories.
+Right now I'm **Tech & Product Lead at PANCA Negocios** and a **software engineer at Handel**. I like being in between product and engineering: figuring out what hurts the business, deciding what to build, and then getting into the code. Lately I'm deep into AI agents that have to work with real customers, and slowly learning SwiftUI.
 
-### Built out of curiosity
+The work I can't push here is on my [portfolio](https://porafolio.amplify.app/).
 
-[**Notas Rápidas**](https://github.com/Luis24M/notas-rapidas-mac). I kept forgetting what people told me mid-task, so I put a notes app in the macOS menu bar.
+---
 
-[**Node features vs. money laundering**](https://github.com/Luis24M/elliptic2-node-features). Where does the signal live in Elliptic2? In the node features, it turns out. A GNN on one consumer GPU beat a baseline that needed 160 CPUs and days.
+## Built out of curiosity
 
-[**Is vibe-coded software less secure?**](https://github.com/Luis24M/vibeSecurity) I scanned 550 repos to check. The vibe-coded ones had about twice the vulnerabilities per line of code.
+### [Notas Rápidas](https://github.com/Luis24M/notas-rapidas-mac)
+You're focused, someone tells you something important, and five minutes later it's gone. That kept happening to me, so I made a notes app that lives in the macOS menu bar. Now my to-dos stare at me from the top of the screen, count and all.
 
-[**GHL Workflow Toolkit**](https://github.com/Luis24M/ghl-workflow-toolkit). A Claude Code plugin, because GoHighLevel's API docs leave out the parts you actually need.
+### [Node features vs. money laundering](https://github.com/Luis24M/elliptic2-node-features)
+I wanted to know where the signal was in Elliptic2, a Bitcoin money-laundering dataset. Turns out almost all of it was in the node features. A GNN on a single home GPU beat a baseline that ran on 160 CPUs for days.
 
-And from university: [polyp detection](https://github.com/Luis24M/DL_Proyecto_MoralesLuis_Deteccion) with YOLOv8 and [tweet emotion classification](https://github.com/Luis24M/nlp_final) with BERT.
+### [Is vibe-coded software less secure?](https://github.com/Luis24M/vibeSecurity)
+With so many people coding by prompt, I got curious about what happens to security. I checked 550 repos, half vibe-coded and half written the old way. The vibe-coded ones had almost twice the vulnerabilities per line of code.
 
-### What I reach for
+### [GHL Workflow Toolkit](https://github.com/Luis24M/ghl-workflow-toolkit)
+I fought GoHighLevel's API for a while, because the docs don't tell you how to build workflows that actually work. Everything I figured out went into a Claude Code plugin, so nobody else has to go through the same thing.
+
+### From university
+- [Polyp detection](https://github.com/Luis24M/DL_Proyecto_MoralesLuis_Deteccion) in colonoscopy images with YOLOv8.
+- [Tweet emotion classification](https://github.com/Luis24M/nlp_final), from TF-IDF to BERT.
+
+---
+
+## What I work with
 
 <img src="https://skillicons.dev/icons?i=ts,nestjs,angular,react,postgres,mongodb,redis,python,pytorch,swift&perline=10" alt="TypeScript, NestJS, Angular, React Native, PostgreSQL, MongoDB, Redis, Python, PyTorch, Swift">
 
-### Say hi
+## Say hi
 
-[LinkedIn](https://www.linkedin.com/in/lui24) · [Email](mailto:luno2402@gmail.com) · or open an issue on any of these repos.
+If something here caught your eye, or you're dealing with a similar problem, reach me on [LinkedIn](https://www.linkedin.com/in/lui24) or by [email](mailto:luno2402@gmail.com).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luis24M/Luis24M/output/github-contribution-grid-snake-dark.svg">
